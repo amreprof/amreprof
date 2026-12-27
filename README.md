@@ -1,6 +1,6 @@
 # Hi, I'm [Denis] Amr Elsayed 👋
 
-I'm working toward a career as an *IT Support Specialist*.
+I'm working toward a career as an *IT Support Specialist* and *CyberSecurity Specialist*
 
 ## 🛠️ What I'm building
 This GitHub is my hands-on portfolio projects where I set up, break, and fix real IT systems (networks, Windows/AD environments, ticketing workflows, scripts, cloud admin) to build practical troubleshooting skills for MSP and helpdesk environments.
