@@ -24,4 +24,4 @@ This GitHub is my hands-on portfolio projects where I set up, break, and fix rea
 
 ## 📫 Contact
 email: amreprof@gmail.com
-Whastapp: +90 535 504 27 33
+Whastapp: +998 500 410 365
